@@ -679,6 +679,71 @@
             margin-bottom: 3px;
         }
 
+
+        /* ===== CAIXA DA RESENHA DO FILME ===== */
+
+.resenha-card {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 350px;
+    padding: 25px;
+}
+
+/* Organização do texto e da imagem */
+.resenha-conteudo {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+}
+
+/* Parte escrita */
+.resenha-texto {
+    text-align: left;
+}
+
+.resenha-texto h4 {
+    color: #8C5313;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+}
+
+.resenha-texto h5 {
+    margin-bottom: 12px;
+}
+
+/* Imagem à direita */
+.resenha-imagem {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+/* Todos os títulos h4 da Filosofia em marrom */
+.filosofia-cards-right .card-produto-filosofia h4 {
+    color: #8C5313;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 900px) {
+    .resenha-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .resenha-imagem {
+        height: 220px;
+    }
+
+    .resenha-card {
+        grid-column: 1;
+    }
+}
+
+
+
         /* ==========================================
            SEÇÃO SOLUÇÃO
            ========================================== */
@@ -1159,17 +1224,34 @@
                         </div>
                     </div>
 
-                     <!-- Cartão 5 -->
-                    <div class="card-produto-filosofia">
-                        <div class="card-produto-body">
-                            <h4>Resenha do Filme "A Guerra do Fogo"</h4>
-                            <h5><i>Dir. Jean-Jacques Annaud (1981)</i></h5>
-                            <br>
-                            <p>O filme A Guerra do Fogo mostra a importância da ciência e da tecnologia para a evolução humana durante a Pré-História. A história apresenta grupos de seres humanos que dependiam do fogo para sobreviver, utilizando-o para se aquecer, preparar alimentos e se proteger dos animais. Ao longo do filme, percebemos que o domínio do fogo foi uma grande conquista, pois permitiu melhorar as condições de vida. A ciência está relacionada à observação e à descoberta de fenômenos da natureza, enquanto a tecnologia aparece na criação de técnicas e ferramentas para produzir e controlar o fogo. Além disso, o filme demonstra que a evolução humana também aconteceu por meio da inteligência, da comunicação e da troca de conhecimentos entre os grupos. Essas experiências possibilitaram o aprendizado de novas técnicas e habilidades. Portanto, a obra mostra que a ciência e a tecnologia foram fundamentais para a evolução humana, pois permitiram que nossos antepassados superassem dificuldades, transformassem a natureza a seu favor e desenvolvessem melhores condições de sobrevivência.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+                     <!-- Cartão 5: Resenha do Filme -->
+<div class="card-produto-filosofia resenha-card">
+
+    <div class="resenha-conteudo">
+
+        <!-- TEXTO À ESQUERDA -->
+        <div class="card-produto-body resenha-texto">
+
+            <h4>Resenha do Filme "A Guerra do Fogo"</h4>
+
+            <h5><i>Dir. Jean-Jacques Annaud (1981)</i></h5>
+
+            <br>
+
+            <p>O filme A Guerra do Fogo mostra a importância da ciência e da tecnologia para a evolução humana durante a Pré-História. A história apresenta grupos de seres humanos que dependiam do fogo para sobreviver, utilizando-o para se aquecer, preparar alimentos e se proteger dos animais. Ao longo do filme, percebemos que o domínio do fogo foi uma grande conquista, pois permitiu melhorar as condições de vida. A ciência está relacionada à observação e à descoberta de fenômenos da natureza, enquanto a tecnologia aparece na criação de técnicas e ferramentas para produzir e controlar o fogo. Além disso, o filme demonstra que a evolução humana também aconteceu por meio da inteligência, da comunicação e da troca de conhecimentos entre os grupos. Essas experiências possibilitaram o aprendizado de novas técnicas e habilidades. Portanto, a obra mostra que a ciência e a tecnologia foram fundamentais para a evolução humana, pois permitiram que nossos antepassados superassem dificuldades, transformassem a natureza a seu favor e desenvolvessem melhores condições de sobrevivência.</p>
+
+        </div>
+
+        <!-- IMAGEM À DIREITA -->
+        <div class="resenha-foto">
+            <img src="Aguerradofogo.png"
+                 alt="Cena do filme A Guerra do Fogo"
+                 class="resenha-imagem">
+        </div>
+
+    </div>
+
+</div>
         </section>
 
         <!-- SOLUÇÃO -->
